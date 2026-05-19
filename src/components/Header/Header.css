@@ -1,0 +1,23 @@
+.cabecalho {
+  background-color: var(--preto);
+  color: var(--branco);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.cabecalho nav {
+  display: flex;
+  gap: 20px;
+}
+
+.cabecalho a {
+  color: var(--branco);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cabecalho a:hover {
+  color: var(--azulzinho);
+}

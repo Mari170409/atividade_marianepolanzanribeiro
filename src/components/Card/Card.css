@@ -1,0 +1,31 @@
+.card {
+  background-color: var(--branco);
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid var(--azulzinho);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: var(--roxo);
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: var(--preto);
+}
+
+.destaque {
+  background-color: var(--azulzinho);
+  border: 3px solid var(--roxo);
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}

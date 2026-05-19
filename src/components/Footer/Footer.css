@@ -1,0 +1,11 @@
+.rodape {
+  background-color: var(--preto);
+  color: var(--branco);
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+}
+
+.rodape p {
+  margin-bottom: 15px;
+}
